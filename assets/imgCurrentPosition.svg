@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Current position">
+<rect width="34" height="34" rx="17" fill="#B0D7D8"/>
+<path id="Position dot" d="M23.5 17C23.5 20.5899 20.5899 23.5 17 23.5C13.4101 23.5 10.5 20.5899 10.5 17C10.5 13.4101 13.4101 10.5 17 10.5C20.5899 10.5 23.5 13.4101 23.5 17Z" fill="#5D6B6B" stroke-width="3" stroke="white"/>
+</g>
+</svg>

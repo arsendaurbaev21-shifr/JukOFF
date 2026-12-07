@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="58" height="28" viewBox="0 0 58 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Building footprint">
+<path d="M0 0L58 6V28H4L0 0Z" fill="#D5E5E5"/>
+<mask id="stroke0_0_73" fill="white">
+<path d="M0 0L58 6V28H4L0 0Z"/>
+</mask>
+<path d="M0 0L58 6V28H4L0 0Z" stroke-width="2" stroke="#344747" stroke-opacity="0.156863" mask="url(#stroke0_0_73)"/>
+</g>
+</svg>

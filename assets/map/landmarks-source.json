@@ -1,0 +1,544 @@
+{
+  "Хан Шатыр": [
+    {
+      "place_id": 215459536,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 460703779,
+      "lat": "51.1325048",
+      "lon": "71.4038607",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "shop",
+      "name": "Хан Шатыр",
+      "display_name": "Хан Шатыр, 37, Тұран даңғылы, Астана орталығы, Нұра ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1317438",
+        "51.1332740",
+        "71.4024699",
+        "71.4052753"
+      ]
+    },
+    {
+      "place_id": 213154249,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4109037548,
+      "lat": "51.1334549",
+      "lon": "71.4068734",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "highway",
+      "name": "Khan Shatyr",
+      "display_name": "Khan Shatyr, Тұран даңғылы, Астана орталығы, Нұра ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1334049",
+        "51.1335049",
+        "71.4068234",
+        "71.4069234"
+      ]
+    }
+  ],
+  "Астана Арена": [
+    {
+      "place_id": 215853570,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1460088073,
+      "lat": "51.1083923",
+      "lon": "71.4028672",
+      "category": "leisure",
+      "type": "stadium",
+      "place_rank": 30,
+      "importance": 0.5052967700490137,
+      "addresstype": "leisure",
+      "name": "Astana Arena",
+      "display_name": "Astana Arena, 48, Тұран даңғылы, Астана орталығы, Нұра ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1064743",
+        "51.1098607",
+        "71.3994188",
+        "71.4061404"
+      ]
+    }
+  ],
+  "MEGA Silk Way": [
+    {
+      "place_id": 423792337,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 499328514,
+      "lat": "51.0890861",
+      "lon": "71.4072859",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "shop",
+      "name": "Mega Silk Way",
+      "display_name": "Mega Silk Way, 62, Қабанбай Батыр даңғылы, район Есиль, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.0880146",
+        "51.0901648",
+        "71.4038211",
+        "71.4108396"
+      ]
+    },
+    {
+      "place_id": 215905298,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6010603108,
+      "lat": "51.0891820",
+      "lon": "71.4066780",
+      "category": "shop",
+      "type": "clothes",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "shop",
+      "name": "Mark Formelle",
+      "display_name": "Mark Formelle, 62, Қабанбай Батыр даңғылы, район Есиль, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.0891320",
+        "51.0892320",
+        "71.4066280",
+        "71.4067280"
+      ]
+    }
+  ],
+  "Дворец мира и согласия": [],
+  "Хазрет Султан": [
+    {
+      "place_id": 214937627,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 240860325,
+      "lat": "51.1254495",
+      "lon": "71.4721422",
+      "category": "amenity",
+      "type": "place_of_worship",
+      "place_rank": 30,
+      "importance": 0.3047903492217065,
+      "addresstype": "amenity",
+      "name": "Әзірет Сұлтан мешіті",
+      "display_name": "Әзірет Сұлтан мешіті, 48, Рақымжан Қошқарбаев даңғылы, Сарайшық ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1248691",
+        "51.1259820",
+        "71.4712133",
+        "71.4731723"
+      ]
+    }
+  ],
+  "Қазақ елі": [
+    {
+      "place_id": 215560861,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2681623412,
+      "lat": "51.1221098",
+      "lon": "71.4698815",
+      "category": "historic",
+      "type": "memorial",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "historic",
+      "name": "Қазақ елі",
+      "display_name": "Қазақ елі, Тәуелсіздік алаңы, Сарайшық ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1220598",
+        "51.1221598",
+        "71.4698315",
+        "71.4699315"
+      ]
+    }
+  ],
+  "Дворец спорта Казахстан": [
+    {
+      "place_id": 215558021,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 241241650,
+      "lat": "51.1557618",
+      "lon": "71.4652463",
+      "category": "building",
+      "type": "construction",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "building",
+      "name": "Дворец спорта Казахстан",
+      "display_name": "Дворец спорта Казахстан, 7, Қаныш Сәтбаев көшесі, район Алматы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1551206",
+        "51.1564030",
+        "71.4640810",
+        "71.4664116"
+      ]
+    }
+  ],
+  "Центральный парк": [
+    {
+      "place_id": 202705369,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1462090795,
+      "lat": "50.2874450",
+      "lon": "57.1865389",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.1507975276546128,
+      "addresstype": "park",
+      "name": "Қазақстан Республикасының Тұңғыш Президенті атындағы саябақ",
+      "display_name": "Қазақстан Республикасының Тұңғыш Президенті атындағы саябақ, Ақтөбе Қ.Ә., Район Астана, Ақтөбе облысы, Қазақстан",
+      "boundingbox": [
+        "50.2846489",
+        "50.2906759",
+        "57.1818933",
+        "57.1912814"
+      ]
+    }
+  ],
+  "Сине Темпоре": [],
+  "Астана-1": [
+    {
+      "place_id": 216098398,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4020137343,
+      "lat": "51.1958965",
+      "lon": "71.4099867",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.3331894015087746,
+      "addresstype": "railway",
+      "name": "Астана-1",
+      "display_name": "Астана-1, улица Гете, Агроқалашық, Сарыарқа ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1908965",
+        "51.2008965",
+        "71.4049867",
+        "71.4149867"
+      ]
+    },
+    {
+      "place_id": 215922370,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4091065638,
+      "lat": "51.1958327",
+      "lon": "71.4099388",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "railway",
+      "name": "Астана-1",
+      "display_name": "Астана-1, улица Гете, Агроқалашық, Сарыарқа ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1957827",
+        "51.1958827",
+        "71.4098888",
+        "71.4099888"
+      ]
+    }
+  ],
+  "Астана Опера": [
+    {
+      "place_id": 216040642,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 917478479,
+      "lat": "51.1354596",
+      "lon": "71.4106592",
+      "category": "amenity",
+      "type": "theatre",
+      "place_rank": 30,
+      "importance": 0.311877314681546,
+      "addresstype": "amenity",
+      "name": "Астана Опера",
+      "display_name": "Астана Опера, 1, Қонаев көшесі, Астана орталығы, Нұра ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1346350",
+        "51.1362674",
+        "71.4098922",
+        "71.4116137"
+      ]
+    },
+    {
+      "place_id": 215910511,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4109037546,
+      "lat": "51.1362398",
+      "lon": "71.4085309",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "highway",
+      "name": "Астана Опера",
+      "display_name": "Астана Опера, Тұран даңғылы, Астана орталығы, Нұра ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1361898",
+        "51.1362898",
+        "71.4084809",
+        "71.4085809"
+      ]
+    }
+  ],
+  "Триатлон парк": [
+    {
+      "place_id": 215198359,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1363058986,
+      "lat": "51.1360431",
+      "lon": "71.4500015",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.08006872587167159,
+      "addresstype": "park",
+      "name": "Триатлон саябағы",
+      "display_name": "Триатлон саябағы, район Алматы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1316994",
+        "51.1388537",
+        "71.4447539",
+        "71.4548020"
+      ]
+    },
+    {
+      "place_id": 215173234,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1103056701,
+      "lat": "51.1320167",
+      "lon": "71.4488456",
+      "category": "highway",
+      "type": "cycleway",
+      "place_rank": 27,
+      "importance": 0.040068725871671616,
+      "addresstype": "road",
+      "name": "Триатлон Парк",
+      "display_name": "Триатлон Парк, район Алматы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1319315",
+        "51.1321326",
+        "71.4486250",
+        "71.4490797"
+      ]
+    }
+  ],
+  "Нурлы Жол": [
+    {
+      "place_id": 218217344,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13676555260,
+      "lat": "51.1124516",
+      "lon": "71.5317705",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.3307177672703685,
+      "addresstype": "railway",
+      "name": "Астана Нұрлы-Жол",
+      "display_name": "Астана Нұрлы-Жол, 8, улица Ахмета Байтурсынова, Сарайшық ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1074516",
+        "51.1174516",
+        "71.5267705",
+        "71.5367705"
+      ]
+    },
+    {
+      "place_id": 215470300,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13676555263,
+      "lat": "51.1124333",
+      "lon": "71.5318829",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "railway",
+      "name": "Нурлы Жол",
+      "display_name": "Нурлы Жол, 8, улица Ахмета Байтурсынова, Сарайшық ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1123833",
+        "51.1124833",
+        "71.5318329",
+        "71.5319329"
+      ]
+    }
+  ],
+  "Национальный музей Республики Казахстан": [
+    {
+      "place_id": 218231647,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4894937300,
+      "lat": "51.1182297",
+      "lon": "71.4693823",
+      "category": "tourism",
+      "type": "museum",
+      "place_rank": 30,
+      "importance": 0.2946949388609965,
+      "addresstype": "tourism",
+      "name": "Национальный музей Республики Казахстан",
+      "display_name": "Национальный музей Республики Казахстан, улица Шамши Калдаяков, Сарайшық ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1181797",
+        "51.1182797",
+        "71.4693323",
+        "71.4694323"
+      ]
+    }
+  ],
+  "Нур Алем": [],
+  "Palace of Peace and Reconciliation": [
+    {
+      "place_id": 215560375,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 166197368,
+      "lat": "51.1231230",
+      "lon": "71.4634559",
+      "category": "amenity",
+      "type": "community_centre",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "amenity",
+      "name": "Бейбітшілік және келісім сарайы",
+      "display_name": "Бейбітшілік және келісім сарайы, 57, Тәуелсіздік даңғылы, Сарайшық ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1227843",
+        "51.1234616",
+        "71.4629118",
+        "71.4639999"
+      ]
+    }
+  ],
+  "Nur Alem": [
+    {
+      "place_id": 215017620,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1460675888,
+      "lat": "51.1006687",
+      "lon": "71.4513868",
+      "category": "landuse",
+      "type": "residential",
+      "place_rank": 24,
+      "importance": 0.08006872587167159,
+      "addresstype": "residential",
+      "name": "Zhana Alem",
+      "display_name": "Zhana Alem, район Есиль, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1001198",
+        "51.1012114",
+        "71.4505979",
+        "71.4521946"
+      ]
+    },
+    {
+      "place_id": 417439607,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1512939121,
+      "lat": "51.1742609",
+      "lon": "71.4134613",
+      "category": "amenity",
+      "type": "kindergarten",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "amenity",
+      "name": "№22 \"Әлем\" балабақшасы",
+      "display_name": "№22 \"Әлем\" балабақшасы, улица Желтоксан, Агроқалашық, Сарыарқа ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1734871",
+        "51.1746761",
+        "71.4128961",
+        "71.4139521"
+      ]
+    }
+  ],
+  "Central Park": [],
+  "Sine Tempore": [],
+  "Нұр Әлем": [
+    {
+      "place_id": 215505707,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1456060938,
+      "lat": "51.0941567",
+      "lon": "71.4421082",
+      "category": "landuse",
+      "type": "residential",
+      "place_rank": 24,
+      "importance": 0.08006872587167159,
+      "addresstype": "residential",
+      "name": "Алем",
+      "display_name": "Алем, район Есиль, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.0937147",
+        "51.0945986",
+        "71.4415373",
+        "71.4426792"
+      ]
+    },
+    {
+      "place_id": 215539185,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4893378512,
+      "lat": "51.1778835",
+      "lon": "71.4355248",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "shop",
+      "name": "Алем",
+      "display_name": "Алем, 62, проспект Богенбай Батыра, Байқоңыр ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1778335",
+        "51.1779335",
+        "71.4354748",
+        "71.4355748"
+      ]
+    }
+  ],
+  "Орталық саябақ": [],
+  "Жастар сарайы": [
+    {
+      "place_id": 215580525,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 240376675,
+      "lat": "51.1700500",
+      "lon": "71.4278205",
+      "category": "amenity",
+      "type": "community_centre",
+      "place_rank": 30,
+      "importance": 6.872587167158034e-05,
+      "addresstype": "amenity",
+      "name": "Дворец Юность",
+      "display_name": "Дворец Юность, 34, Республика даңғылы, Байқоңыр ауданы, Астана, 010000, Қазақстан",
+      "boundingbox": [
+        "51.1697397",
+        "51.1703600",
+        "71.4270535",
+        "71.4285875"
+      ]
+    }
+  ]
+}

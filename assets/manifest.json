@@ -1,0 +1,305 @@
+{
+  "imgWalkingRoute": {
+    "file": "imgWalkingRoute.png"
+  },
+  "imgBrandMark": {
+    "file": "imgBrandMark.svg",
+    "width": "32",
+    "height": "32"
+  },
+  "imgIcon": {
+    "file": "imgIcon.svg",
+    "width": "20",
+    "height": "20"
+  },
+  "imgIcon1": {
+    "file": "imgIcon1.svg",
+    "width": "17.7004",
+    "height": "18.7508"
+  },
+  "imgIcon2": {
+    "file": "imgIcon2.svg",
+    "width": "20",
+    "height": "20"
+  },
+  "imgIcon3": {
+    "file": "imgIcon3.svg",
+    "width": "20",
+    "height": "20"
+  },
+  "imgIcon4": {
+    "file": "imgIcon4.svg",
+    "width": "19.7",
+    "height": "19.7"
+  },
+  "imgCityParcels": {
+    "file": "imgCityParcels.svg",
+    "width": "966",
+    "height": "590"
+  },
+  "imgCityStreets": {
+    "file": "imgCityStreets.svg",
+    "width": "966",
+    "height": "590"
+  },
+  "imgBuildingFootprint": {
+    "file": "imgBuildingFootprint.svg",
+    "width": "73",
+    "height": "44"
+  },
+  "imgBuildingFootprint1": {
+    "file": "imgBuildingFootprint1.svg",
+    "width": "69",
+    "height": "46"
+  },
+  "imgBuildingFootprint2": {
+    "file": "imgBuildingFootprint2.svg",
+    "width": "80",
+    "height": "42"
+  },
+  "imgBuildingFootprint3": {
+    "file": "imgBuildingFootprint3.svg",
+    "width": "84",
+    "height": "56"
+  },
+  "imgBuildingFootprint4": {
+    "file": "imgBuildingFootprint4.svg",
+    "width": "58",
+    "height": "28"
+  },
+  "imgBuildingFootprint5": {
+    "file": "imgBuildingFootprint5.svg",
+    "width": "62",
+    "height": "30"
+  },
+  "imgBuildingFootprint6": {
+    "file": "imgBuildingFootprint6.svg",
+    "width": "66",
+    "height": "74"
+  },
+  "imgBuildingFootprint7": {
+    "file": "imgBuildingFootprint7.svg",
+    "width": "78",
+    "height": "39"
+  },
+  "imgBuildingFootprint8": {
+    "file": "imgBuildingFootprint8.svg",
+    "width": "59",
+    "height": "31"
+  },
+  "imgBuildingFootprint9": {
+    "file": "imgBuildingFootprint9.svg",
+    "width": "73",
+    "height": "42"
+  },
+  "imgBuildingFootprint10": {
+    "file": "imgBuildingFootprint10.svg",
+    "width": "31",
+    "height": "44"
+  },
+  "imgBuildingFootprint11": {
+    "file": "imgBuildingFootprint11.svg",
+    "width": "50",
+    "height": "73"
+  },
+  "imgBuildingFootprint12": {
+    "file": "imgBuildingFootprint12.svg",
+    "width": "47",
+    "height": "61"
+  },
+  "imgBuildingFootprint13": {
+    "file": "imgBuildingFootprint13.svg",
+    "width": "107",
+    "height": "38"
+  },
+  "imgBuildingFootprint14": {
+    "file": "imgBuildingFootprint14.svg",
+    "width": "105",
+    "height": "46"
+  },
+  "imgBuildingFootprint15": {
+    "file": "imgBuildingFootprint15.svg",
+    "width": "65",
+    "height": "42"
+  },
+  "imgBuildingFootprint16": {
+    "file": "imgBuildingFootprint16.svg",
+    "width": "80",
+    "height": "44"
+  },
+  "imgBuildingFootprint17": {
+    "file": "imgBuildingFootprint17.svg",
+    "width": "80",
+    "height": "56"
+  },
+  "imgBuildingFootprint18": {
+    "file": "imgBuildingFootprint18.svg",
+    "width": "108",
+    "height": "106"
+  },
+  "imgBuildingFootprint19": {
+    "file": "imgBuildingFootprint19.svg",
+    "width": "67",
+    "height": "45"
+  },
+  "imgBuildingFootprint20": {
+    "file": "imgBuildingFootprint20.svg",
+    "width": "62",
+    "height": "61"
+  },
+  "imgBuildingFootprint21": {
+    "file": "imgBuildingFootprint21.svg",
+    "width": "72",
+    "height": "119"
+  },
+  "imgBuildingFootprint22": {
+    "file": "imgBuildingFootprint22.svg",
+    "width": "72",
+    "height": "76"
+  },
+  "imgBuildingFootprint23": {
+    "file": "imgBuildingFootprint23.svg",
+    "width": "72",
+    "height": "47"
+  },
+  "imgBuildingFootprint24": {
+    "file": "imgBuildingFootprint24.svg",
+    "width": "92",
+    "height": "105"
+  },
+  "imgBuildingFootprint25": {
+    "file": "imgBuildingFootprint25.svg",
+    "width": "62",
+    "height": "42"
+  },
+  "imgBuildingFootprint26": {
+    "file": "imgBuildingFootprint26.svg",
+    "width": "68",
+    "height": "42"
+  },
+  "imgBuildingFootprint27": {
+    "file": "imgBuildingFootprint27.svg",
+    "width": "50",
+    "height": "99"
+  },
+  "imgBuildingFootprint28": {
+    "file": "imgBuildingFootprint28.svg",
+    "width": "109",
+    "height": "49"
+  },
+  "imgBuildingFootprint29": {
+    "file": "imgBuildingFootprint29.svg",
+    "width": "43",
+    "height": "57"
+  },
+  "imgBuildingFootprint30": {
+    "file": "imgBuildingFootprint30.svg",
+    "width": "43",
+    "height": "52"
+  },
+  "imgBuildingFootprint31": {
+    "file": "imgBuildingFootprint31.svg",
+    "width": "92",
+    "height": "111"
+  },
+  "imgBuildingFootprint32": {
+    "file": "imgBuildingFootprint32.svg",
+    "width": "81",
+    "height": "51"
+  },
+  "imgBuildingFootprint33": {
+    "file": "imgBuildingFootprint33.svg",
+    "width": "81",
+    "height": "40"
+  },
+  "imgBuildingFootprint34": {
+    "file": "imgBuildingFootprint34.svg",
+    "width": "72",
+    "height": "95"
+  },
+  "imgBuildingFootprint35": {
+    "file": "imgBuildingFootprint35.svg",
+    "width": "74",
+    "height": "41"
+  },
+  "imgBuildingFootprint36": {
+    "file": "imgBuildingFootprint36.svg",
+    "width": "68",
+    "height": "69"
+  },
+  "imgBuildingFootprint37": {
+    "file": "imgBuildingFootprint37.svg",
+    "width": "90",
+    "height": "26"
+  },
+  "imgBuildingFootprint38": {
+    "file": "imgBuildingFootprint38.svg",
+    "width": "66",
+    "height": "26"
+  },
+  "imgBuildingFootprint39": {
+    "file": "imgBuildingFootprint39.svg",
+    "width": "53",
+    "height": "31"
+  },
+  "imgBuildingFootprint40": {
+    "file": "imgBuildingFootprint40.svg",
+    "width": "109",
+    "height": "25"
+  },
+  "imgBuildingFootprint41": {
+    "file": "imgBuildingFootprint41.svg",
+    "width": "107",
+    "height": "25"
+  },
+  "imgBuildingFootprint42": {
+    "file": "imgBuildingFootprint42.svg",
+    "width": "142",
+    "height": "24"
+  },
+  "imgBuildingFootprint43": {
+    "file": "imgBuildingFootprint43.svg",
+    "width": "92",
+    "height": "27"
+  },
+  "imgPromenadePlanting": {
+    "file": "imgPromenadePlanting.svg",
+    "width": "50",
+    "height": "10"
+  },
+  "imgLandmarkPlaza": {
+    "file": "imgLandmarkPlaza.svg",
+    "width": "102",
+    "height": "102"
+  },
+  "imgBaiterekLandmark": {
+    "file": "imgBaiterekLandmark.svg",
+    "width": "36",
+    "height": "76"
+  },
+  "imgWalkingRouteUnderlay": {
+    "file": "imgWalkingRouteUnderlay.svg",
+    "width": "120",
+    "height": "68"
+  },
+  "imgPinTip": {
+    "file": "imgPinTip.svg",
+    "width": "14",
+    "height": "8"
+  },
+  "imgPinTip1": {
+    "file": "imgPinTip1.svg",
+    "width": "14",
+    "height": "8"
+  },
+  "imgCurrentPosition": {
+    "file": "imgCurrentPosition.svg",
+    "width": "34",
+    "height": "34"
+  },
+  "imgJukAiMascot": {
+    "file": "imgJukAiMascot.svg",
+    "width": "120",
+    "height": "120"
+  }
+}
